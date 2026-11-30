@@ -1,4 +1,4 @@
-name: Build SIYORA APK
+nam.github/workflows/main.yml
 
 on:
   push:
